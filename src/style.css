@@ -1,0 +1,14 @@
+body {
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  color: red;
+}
+
+.movie-card {
+  background-color: #222222;
+  padding: 15px;
+  margin-bottom: 15px;
+}
